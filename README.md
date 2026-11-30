@@ -55,7 +55,7 @@
 |---|---|
 | **A, B, C, D, E, F, G** | Ввод ответа нотой (нота нажимается как на пианино). Работает независимо от раскладки клавиатуры. |
 | **Shift + буква нот** | Диез (например, Shift+D — D♯). |
-| **Пробел, затем буква ноты** | Бемоль (например, пробел, потом G — G♭). |
+| **Alt + нота** | Бемоль (например,Alt+G — G♭). |
 | **Пробел** (после того, как ответ уже дан) | Перейти к следующему вопросу. |
 | **Колесо мыши вверх** | Повторить текущий вопрос. |
 | **Колесо мыши вниз** | Перейти к новому вопросу (можно в любой момент, даже до ответа). |
@@ -164,7 +164,7 @@ For each mode you can choose:
 |---|---|
 | **A, B, C, D, E, F, G** | Answer with a note (pressed like on a piano). Works regardless of keyboard layout. |
 | **Shift + note letter** | Sharp (e.g., Shift+D — D♯). |
-| **Space, then note letter** | Flat (e.g., Space, then G — G♭). |
+| **Alt + note letter** | Flat (e.g., Alt+G — G♭). |
 | **Space** (after already answering) | Go to the next question. |
 | **Mouse wheel up** | Repeat the current question. |
 | **Mouse wheel down** | Go to a new question (works at any time, even before answering). |
@@ -273,7 +273,7 @@ window.EAR_TRAINER_CONFIG = {
 |---|---|
 | **A, B, C, D, E, F, G** | 用音符作答（按下方式如同弹钢琴）。与键盘布局无关。 |
 | **Shift + 音符字母** | 升号（例如 Shift+D — D♯）。 |
-| **空格，然后音符字母** | 降号（例如空格后按 G — G♭）。 |
+| **Alt + 音符字母** | 降号（例如 Alt+G — G♭）。 |
 | **空格**（已作答后） | 进入下一题。 |
 | **鼠标滚轮向上** | 重复当前题目。 |
 | **鼠标滚轮向下** | 切换到新题目（任意时刻均可，包括作答前）。 |
